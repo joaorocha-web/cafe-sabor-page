@@ -1,0 +1,45 @@
+:root {
+  --bg-primary: #F5EFE6;
+  --primary-color: #6B4F3B;
+  --secondary-color: #D4A373;
+  --highlight-color: #C08A8A;
+}
+
+html{
+  scroll-snap-type: mandatory;
+}
+
+body{
+  margin: 0;
+  background: #fffaf4;
+  font-family: 'Poppins', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+    scroll-snap-type: none;
+  }
+}
+
+
+
+
+
+
+
+
+
